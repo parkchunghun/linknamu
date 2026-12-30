@@ -9,8 +9,8 @@ export type LinkItem = {
 };
 
 export const profile = {
-  name: "김클로",
-  bio: "세계 최강 바이브코더",
+  name: "박중훈",
+  bio: "임상병리사 | AI 공부중",
   image: "/profile.svg",
 };
 
